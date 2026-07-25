@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💙 For You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========================= -->
+    <!-- OPENING -->
+    <!-- ========================= -->
+    <section id="opening" class="screen active">
+        <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body"></div>
+            <div class="heart" id="heart">❤️</div>
+        </div>
+        <p class="hint">Pencet hatinya ya 👉👈</p>
+    </section>
+    <!-- ========================= -->
+    <!-- GREETING -->
+    <!-- ========================= -->
+    <section id="greeting" class="screen">
+        <h1>HEH LO 👀</h1>
+        <h2>IYA DIRIMU 👉👈</h2>
+        <p>I ada sesuatu buat you.</p>
+        <p>Buka ye.</p>
+        <button id="btnGreeting">
+            💌 BUKA INI
+        </button>
+    </section>
+    <!-- ========================= -->
+    <!-- SURPRISE -->
+    <!-- ========================= -->
+    <section id="surprise" class="screen">
+        <h1>YEYYYYY 🥹🩷</h1>
+        <p>KAMU BENERAN DIBUKA.</p>
+        <p>Berarti penasaran ya? 👀</p>
+        <button id="btnSurprise">
+            🚪 Pencet ini lagi sayang
+        </button>
+    </section>
+    <!-- ========================= -->
+    <!-- LETTER -->
+    <!-- ========================= -->
+    <section id="letter" class="screen">
+        <h1>HALOOOO SAYANGGG 💙</h1>
+        <div class="letter-text" id="letterText">
+            <p>Thank you ya udah mau buka iniii. 🤍</p>
+            <p>Sebenernya...</p>
+            <p>Aku bingung mau ngomong apa. 🤏</p>
+            <p>Soalnya ini masih website percobaan pertama yang aku bikin.</p>
+            <p>Jadi...</p>
+            <p>Kamu jadi orang pertama yang lihat. 🥹</p>
+            <p>Hehe, semoga kamu suka yaa.</p>
+            <p>Tapi sebelum itu...</p>
+            <p>Aku cuma mau bilang satu hal.</p>
+            <h2>I LOVE YOU MORE THAN ANYTHING ELSE. 🩵</h2>
+        </div>
+        <button id="btnMemory" class="hidden-btn">
+            📷 Lihat Memory
+        </button>
+    </section>
+    <!-- ========================= -->
+    <!-- MEMORY -->
+    <!-- ========================= -->
+    <section id="memory" class="screen">
+        <h1>📸 Our Little Memories 🤍</h1>
+        <div class="gallery">
+            <div class="photo-box"><img src="image/foto 1.jpg" alt="memory1"></div>
+            <div class="photo-box"><img src="image/foto 2.jpg" alt="memory 2"></div>
+            <div class="photo-box"><img src="image/foto 3.jpg" alt="memory 3"></div>
+            <div class="photo-box"><img src="image/foto 4.jpg" alt="memory 4"></div>
+        </div>
+        <button id="btnEnding">
+            💌 Tutup Surat
+        </button>
+    </section>
+    <!-- ========================= -->
+    <!-- ENDING -->
+    <!-- ========================= -->
+    <section id="ending" class="screen">
+        <div class="envelope-close">💌</div>
+        <h2>Makasih ya udah buka surat ini. 🤍</h2>
+        <p>Sampai di cerita berikutnya. ☁️🩵</p>
+    </section>
+
+    <div class="floating-hearts" id="floatingHearts"></div>
+    <audio id="bgMusic" src="audio/lagu.mp4" loop></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
